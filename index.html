@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TATA BURGER WEBSITE</title>
+    <link rel="shortcut icon" href="tata-removebg-preview.png" type="image/x-icon">
+    <link rel="stylesheet" href="nnc.css">
+</head>
+<body>
+  <div id="home">
+    <ul>
+  <li><a href="#home">HOME</a></li>
+  <li><a href="#foods">FOODS</a></li>
+  <li><a href="#drinks">DRINKS</a></li>
+  <li><a href="#contacts">CONTACTS</a></li>
+</ul>
+
+<H1>WELCOME TO <span>TATA BURGER PAGE!</span></H1>
+
+<H2>TATA BURGERS isn't just about satisfying a craving; it's about a legendary dining experience. <br>
+  Rising above the ordinary, <br>
+  our burgers are crafted for those who demand bold flavors and uncompromising quality. Just like <br>
+  the fiery phoenix in our emblem, <br>
+  we bring passion and high-energy dedication to every single grill, searing premium patties to <br>
+  juicy perfection. Layered with crisp,<br>
+   fresh ingredients, melted cheese, and our signature touch, each bite delivers a powerful <br>
+   combination of classic comfort and epic taste. Established in 2023, <br>
+  TATA BURGERS is proud to serve a <br>
+  legendary feast that conquers your hunger and keeps you coming back for more.</H2>
+
+<img src="tata-removebg-preview.png">
+
+</div>
+</body>
+<body>
+  <div id="foods">
+  <H1><span>FOODS:</span></H1>
+
+  <a>
+    <image src="t.png"></image>
+  </a>
+
+
+  <b>
+    <image src="ta.png"></image>
+  </b>
+
+  <c>
+    <image src="tat.png"></image>
+  </c>
+
+<a>
+  <H1>REGULAR
+    <br>
+    <button class="buy-btn" data-name="Regular Burger" data-price="3.00">$3.00</button><br>
+  </H1>
+  <br>  
+  <h2>CHEESE
+    <br>
+   <button class="buy-btn" data-name="Cheese Burger" data-price="4.50">$4.50</button><br>
+  </h2>
+  <br>
+  <br>
+  <h3>BACON
+    <br>
+    <button class="buy-btn" data-name="Bacon Burger" data-price="7.50">$7.50</button><br>
+  </h3>
+
+  <script>
+// 1. Initialize the cart. It tries to load saved data, otherwise starts empty.
+let cart = JSON.parse(localStorage.getItem('burgerCart')) || [];
+
+// 2. Find all the buy buttons on the page
+const buyButtons = document.querySelectorAll('.buy-btn');
+
+// 3. Add a click event to every button
+buyButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        // Get the item info from the HTML attributes
+        const itemName = button.getAttribute('data-name');
+        const itemPrice = parseFloat(button.getAttribute('data-price'));
+
+        // Create the record object
+        const orderItem = {
+            name: itemName,
+            price: itemPrice,
+            time: new Date().toLocaleTimeString()
+        };
+
+        // 4. Record/Add it to our cart array
+        cart.push(orderItem);
+
+        // 5. Save it to the browser memory (so it survives refreshes)
+        localStorage.setItem('burgerCart', JSON.stringify(cart));
+
+        // 6. Give feedback to the user (and show it in the developer console)
+        alert(`${itemName} added to your order!`);
+        console.log("Current Recorded Orders:", cart);
+    });
+});
+</script>
+</a>
+</div>
+</body>
+
+<body>
+  <div id="drinks">
+<H3>DRINKS:</H3>
+
+<d>
+    <image src="coca cola.webp"></image>
+</d>
+
+
+  <e>
+    <image src="sprite.webp"></image>
+  </e>
+
+  <f>
+    <image src="pepsi.jpg"></image>
+  </f>
+
+  <b>
+    <h1>COCA COLA
+    <br>
+    <button>$1.50</button><br>
+    </h1>
+      <br>
+    <h2>SPRITE
+      <br>
+      <button>$1.50</button><br>
+    </h2>
+      <br>
+    <h3>PEPSI
+      <br>
+      <button>$1.50</button><br>
+    </h3>
+  </b>
+  </div>
+</body>
+
+<body>
+  <q>
+  <div id="contacts">
+  <p>CONTACTS:</p>
+  <H1>PUT YOUR EMAIL DOWN<BR>
+    TO CLAIM YOUR ORDER
+  </H1>
+  <input type=" email"/>
+ <button onclick="submitEmail()">SEND</button>
+
+<script>
+function submitEmail() {
+    alert("Thank you! Your email has been submitted.");
+}
+</script>
+</q>
+</body>
+</html>

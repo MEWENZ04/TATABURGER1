@@ -1,0 +1,189 @@
+ul {
+  list-style-type: none;
+  margin: -10px;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: rgb(0, 255, 13);
+  padding: 14px 16px;
+  text-decoration: none;
+   display: inline-block;
+    transition: 2s ease;
+}
+
+ul li a:hover {
+  background-color: #0d0ad4;
+}
+
+ul li a.active {
+  background-color: #0491aa;
+}
+
+body {
+  background-color :rgb(252, 113, 0)
+}
+
+img{
+    width:50%;
+    height: 30%;
+    position: absolute;
+    right: -230px;
+    bottom: 65%;
+  
+}
+
+H1 {
+  font-size: 100px ;
+  color:#03fff2 ;
+}
+
+H2{
+  font-size: 30px ;
+  color:white ;
+}
+
+span{
+    color: #520000
+}
+
+b img {
+   width:30%;
+    height: 30%;
+    position: absolute;
+    right: 70%;
+    bottom: -55%;
+    border-radius: 50px;
+}
+
+a img {
+   width:30%;
+    height: 30%;
+    position: absolute;
+    right: 5%;
+    bottom: -100%;
+    border-radius: 50px;
+}
+
+c img {
+   width:30%;
+    height: 30%;
+    position: absolute;
+    right: 70%;
+    bottom: -155%;
+    border-radius: 50px;
+}
+
+a H1{
+  font-size: 500% ;
+  color:rgb(255, 255, 255) ;
+  text-align: center ;
+  
+}
+
+a h2{
+   font-size: 500% ;
+  color:rgb(221, 26, 26) ;
+  text-align: center ;
+}
+
+a h3{
+   font-size: 500% ;
+  color:rgb(75, 57, 40) ;
+  text-align: center ;
+}
+
+a button {
+  font-size: 50% ;
+  border-radius: 20px ;
+  background-color: #e0a5a5;
+}
+
+H3 {
+  font-size:500% ;
+  color:#01333b ;
+  bottom:-150% ;
+}
+
+d img {
+  width:30%;
+    height: 30%;
+    position: absolute;
+    right: 70%;
+    bottom: -212%;
+    border-radius: 100px;
+}
+
+e img {
+  width:30%;
+    height: 30%;
+    position: absolute;
+    right: 70%;
+    bottom: -252%;
+    border-radius: 100px;
+}
+
+f img{
+  width:30%;
+    height: 30%;
+    position: absolute;
+    right: 70%;
+    bottom: -298%;
+    border-radius: 100px;
+}
+
+b h1{
+  font-size:500% ;
+  color:#910000 ;
+  text-align: center;
+}
+
+b button{
+   font-size: 50% ;
+  border-radius: 20px ;
+  background-color: #e0a5a5;
+}
+
+b h2{
+  font-size:500% ;
+  color:white ;
+  text-align:center ;
+}
+
+b h3{
+  font-size:500% ;
+  color:rgb(25, 0, 250) ;
+  text-align:center ;
+}
+
+input {
+   font-size: 50% ;
+  border-radius: 20px ;
+  background-color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body q {
+text-align:center;
+font-size: 350% ;
+color:rgb(58, 40, 6) ;  
+
+}
+
+body q H1{
+  font-size: 50% ;
+  color:white ;
+}
+
+#contacts {
+background-color:black ;
+color:white ;
+border-radius: 100px ;
+}
+
